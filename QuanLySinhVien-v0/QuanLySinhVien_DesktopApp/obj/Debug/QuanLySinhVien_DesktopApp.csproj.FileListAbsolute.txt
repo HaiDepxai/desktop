@@ -1,0 +1,13 @@
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\bin\Debug\QuanLySinhVien_DesktopApp.exe.config
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\bin\Debug\QuanLySinhVien_DesktopApp.exe
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\bin\Debug\QuanLySinhVien_DesktopApp.pdb
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.csproj.AssemblyReference.cache
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.GUI.FormSinhVien_Add.resources
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.GUI.FormSinhVien_Edit.resources
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.FormSinhVien_List.resources
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.Properties.Resources.resources
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.csproj.GenerateResource.cache
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.csproj.CoreCompileInputs.cache
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.exe
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.pdb
+D:\c#\QuanLySinhVien-v0\QuanLySinhVien_DesktopApp\obj\Debug\QuanLySinhVien_DesktopApp.exe.config

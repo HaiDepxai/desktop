@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\QuanLySv\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|d:\\c#\\quanlysv\\quanlysv_destopapp\\gui\\formsinhvien_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|solutionrelative:quanlysv_destopapp\\gui\\formsinhvien_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|d:\\c#\\quanlysv\\quanlysv_destopapp\\gui\\formsinhvien_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|solutionrelative:quanlysv_destopapp\\gui\\formsinhvien_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\GUI\\FormSinhVien_Add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|solutionrelative:QuanLySv_DestopApp\\GUI\\FormSinhVien_Add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\Model\\NganhDaoTao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|solutionrelative:QuanLySv_DestopApp\\Model\\NganhDaoTao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\Model\\SinhVien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1009593-C203-4580-9EEB-C126D155F297}|QuanLySv_DestopApp\\QuanLySv_DestopApp.csproj|solutionrelative:QuanLySv_DestopApp\\Model\\SinhVien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 399,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormSinhVien_Edit.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\GUI\\FormSinhVien_Edit.cs",
+              "RelativeDocumentMoniker": "QuanLySv_DestopApp\\GUI\\FormSinhVien_Edit.cs",
+              "ToolTip": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\GUI\\FormSinhVien_Edit.cs [Design]",
+              "RelativeToolTip": "QuanLySv_DestopApp\\GUI\\FormSinhVien_Edit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:58:39.458Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormSinhVien_Add.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\GUI\\FormSinhVien_Add.cs",
+              "RelativeDocumentMoniker": "QuanLySv_DestopApp\\GUI\\FormSinhVien_Add.cs",
+              "ToolTip": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\GUI\\FormSinhVien_Add.cs [Design]",
+              "RelativeToolTip": "QuanLySv_DestopApp\\GUI\\FormSinhVien_Add.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:28:23.88Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NganhDaoTao.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\Model\\NganhDaoTao.cs",
+              "RelativeDocumentMoniker": "QuanLySv_DestopApp\\Model\\NganhDaoTao.cs",
+              "ToolTip": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\Model\\NganhDaoTao.cs",
+              "RelativeToolTip": "QuanLySv_DestopApp\\Model\\NganhDaoTao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T03:35:05.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SinhVien.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\Model\\SinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLySv_DestopApp\\Model\\SinhVien.cs",
+              "ToolTip": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\Model\\SinhVien.cs",
+              "RelativeToolTip": "QuanLySv_DestopApp\\Model\\SinhVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T03:34:00.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormSinhVien_List.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\GUI\\FormSinhVien_List.cs",
+              "RelativeDocumentMoniker": "QuanLySv_DestopApp\\GUI\\FormSinhVien_List.cs",
+              "ToolTip": "D:\\c#\\QuanLySv\\QuanLySv_DestopApp\\GUI\\FormSinhVien_List.cs [Design]",
+              "RelativeToolTip": "QuanLySv_DestopApp\\GUI\\FormSinhVien_List.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T03:28:19.164Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

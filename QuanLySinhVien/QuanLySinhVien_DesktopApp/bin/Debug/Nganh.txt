@@ -1,0 +1,10 @@
+﻿7480201,Công nghệ thông tin
+7340101,Vật lý
+7510301,Kỹ thuật phần mềm
+7380101,Toán ứng dụng
+7520114,Hoá học
+7340301,Triết học
+7480103,Kiến trúc
+7220201,Quản lý nhà nước
+7510202,Báo chí
+7810202,Công nghệ sinh học

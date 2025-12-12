@@ -1,0 +1,16 @@
+D:\c#\Quanlykhoa\Quanlykhoa\bin\Debug\net8.0-windows\Quanlykhoa.exe
+D:\c#\Quanlykhoa\Quanlykhoa\bin\Debug\net8.0-windows\Quanlykhoa.deps.json
+D:\c#\Quanlykhoa\Quanlykhoa\bin\Debug\net8.0-windows\Quanlykhoa.runtimeconfig.json
+D:\c#\Quanlykhoa\Quanlykhoa\bin\Debug\net8.0-windows\Quanlykhoa.dll
+D:\c#\Quanlykhoa\Quanlykhoa\bin\Debug\net8.0-windows\Quanlykhoa.pdb
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\Quanlykhoa.Form1.resources
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\Quanlykhoa.csproj.GenerateResource.cache
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\Quanlykhoa.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\Quanlykhoa.AssemblyInfoInputs.cache
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\Quanlykhoa.AssemblyInfo.cs
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\Quanlykhoa.csproj.CoreCompileInputs.cache
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\Quanlykhoa.dll
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\refint\Quanlykhoa.dll
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\Quanlykhoa.pdb
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\Quanlykhoa.genruntimeconfig.cache
+D:\c#\Quanlykhoa\Quanlykhoa\obj\Debug\net8.0-windows\ref\Quanlykhoa.dll

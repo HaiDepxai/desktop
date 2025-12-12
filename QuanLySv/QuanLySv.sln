@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuanLySv_DestopApp", "QuanLySv_DestopApp\QuanLySv_DestopApp.csproj", "{C1009593-C203-4580-9EEB-C126D155F297}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1009593-C203-4580-9EEB-C126D155F297}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1009593-C203-4580-9EEB-C126D155F297}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1009593-C203-4580-9EEB-C126D155F297}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1009593-C203-4580-9EEB-C126D155F297}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8B4366EA-6793-4695-9735-0BE0282813D0}
+	EndGlobalSection
+EndGlobal

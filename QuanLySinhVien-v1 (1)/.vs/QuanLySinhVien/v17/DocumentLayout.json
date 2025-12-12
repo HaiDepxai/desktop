@@ -1,0 +1,294 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\QuanLySinhVien-v1 (1)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\ui\\formsinhvien_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:ui\\formsinhvien_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\ui\\formsinhvien_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:ui\\formsinhvien_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\ui\\formsinhvien_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:ui\\formsinhvien_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\ui\\formnganh_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:ui\\formnganh_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\ui\\formsinhvien_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:ui\\formsinhvien_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\model\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:model\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\dao\\services\\isinhviendao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:dao\\services\\isinhviendao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\dao\\fakedao\\fakenganhdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:dao\\fakedao\\fakenganhdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\dao\\sinhviendao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:dao\\sinhviendao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\model\\nganhdaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:model\\nganhdaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\ui\\formsinhvien_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:ui\\formsinhvien_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\ui\\formsinhvien_xoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:ui\\formsinhvien_xoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\ui\\formsinhvien_xoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:ui\\formsinhvien_xoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|d:\\c#\\quanlysinhvien-v1 (1)\\ui\\hammorong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42AFE0FE-60F3-4DC4-B01F-04CEBFC29B44}|QuanLySinhVien.csproj|solutionrelative:ui\\hammorong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 399,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormSinhVien_Edit.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Edit.cs",
+              "RelativeDocumentMoniker": "UI\\FormSinhVien_Edit.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Edit.cs",
+              "RelativeToolTip": "UI\\FormSinhVien_Edit.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:50:49.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormSinhVien_List.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_List.cs",
+              "RelativeDocumentMoniker": "UI\\FormSinhVien_List.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_List.cs [Design]",
+              "RelativeToolTip": "UI\\FormSinhVien_List.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:04:44.34Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormSinhVien_Edit.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Edit.cs",
+              "RelativeDocumentMoniker": "UI\\FormSinhVien_Edit.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Edit.cs [Design]",
+              "RelativeToolTip": "UI\\FormSinhVien_Edit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:19:33.137Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormNganh_List.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormNganh_List.cs",
+              "RelativeDocumentMoniker": "UI\\FormNganh_List.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormNganh_List.cs [Design]",
+              "RelativeToolTip": "UI\\FormNganh_List.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:39:30.82Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormSinhVien_List.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_List.cs",
+              "RelativeDocumentMoniker": "UI\\FormSinhVien_List.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_List.cs",
+              "RelativeToolTip": "UI\\FormSinhVien_List.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:19:43.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:40:58.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SinhVien.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\Model\\SinhVien.cs",
+              "RelativeDocumentMoniker": "Model\\SinhVien.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\Model\\SinhVien.cs",
+              "RelativeToolTip": "Model\\SinhVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:52:59.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NganhDaoTao.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\Model\\NganhDaoTao.cs",
+              "RelativeDocumentMoniker": "Model\\NganhDaoTao.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\Model\\NganhDaoTao.cs",
+              "RelativeToolTip": "Model\\NganhDaoTao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:53:01.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FakeNganhDAO.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\DAO\\FakeDAO\\FakeNganhDAO.cs",
+              "RelativeDocumentMoniker": "DAO\\FakeDAO\\FakeNganhDAO.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\DAO\\FakeDAO\\FakeNganhDAO.cs",
+              "RelativeToolTip": "DAO\\FakeDAO\\FakeNganhDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:53:46.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISinhVienDAO.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\DAO\\Services\\ISinhVienDAO.cs",
+              "RelativeDocumentMoniker": "DAO\\Services\\ISinhVienDAO.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\DAO\\Services\\ISinhVienDAO.cs",
+              "RelativeToolTip": "DAO\\Services\\ISinhVienDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:54:02.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SinhVienDAO.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\DAO\\SinhVienDAO.cs",
+              "RelativeDocumentMoniker": "DAO\\SinhVienDAO.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\DAO\\SinhVienDAO.cs",
+              "RelativeToolTip": "DAO\\SinhVienDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:41:12.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormSinhVien_Add.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Add.cs",
+              "RelativeDocumentMoniker": "UI\\FormSinhVien_Add.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Add.cs [Design]",
+              "RelativeToolTip": "UI\\FormSinhVien_Add.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:39:31.928Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormSinhVien_Xoa.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Xoa.cs",
+              "RelativeDocumentMoniker": "UI\\FormSinhVien_Xoa.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Xoa.cs [Design]",
+              "RelativeToolTip": "UI\\FormSinhVien_Xoa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:29:08.774Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormSinhVien_Xoa.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Xoa.cs",
+              "RelativeDocumentMoniker": "UI\\FormSinhVien_Xoa.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\FormSinhVien_Xoa.cs",
+              "RelativeToolTip": "UI\\FormSinhVien_Xoa.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:36:57.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HamMoRong.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\HamMoRong.cs",
+              "RelativeDocumentMoniker": "UI\\HamMoRong.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v1 (1)\\UI\\HamMoRong.cs",
+              "RelativeToolTip": "UI\\HamMoRong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:40:54.139Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

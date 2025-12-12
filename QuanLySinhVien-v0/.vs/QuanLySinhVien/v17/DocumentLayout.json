@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\QuanLySinhVien-v0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|d:\\c#\\quanlysinhvien-v0\\quanlysinhvien_desktopapp\\model\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|solutionrelative:quanlysinhvien_desktopapp\\model\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|D:\\c#\\QuanLySinhVien-v0\\quanlysinhvien_desktopapp\\dao\\sinhviendao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|solutionrelative:quanlysinhvien_desktopapp\\dao\\sinhviendao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|D:\\c#\\QuanLySinhVien-v0\\quanlysinhvien_desktopapp\\gui\\formsinhvien_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|solutionrelative:quanlysinhvien_desktopapp\\gui\\formsinhvien_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|D:\\c#\\QuanLySinhVien-v0\\quanlysinhvien_desktopapp\\gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|solutionrelative:quanlysinhvien_desktopapp\\gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|D:\\c#\\QuanLySinhVien-v0\\quanlysinhvien_desktopapp\\gui\\formsinhvien_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|solutionrelative:quanlysinhvien_desktopapp\\gui\\formsinhvien_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|D:\\c#\\QuanLySinhVien-v0\\quanlysinhvien_desktopapp\\gui\\formsinhvien_add.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|solutionrelative:quanlysinhvien_desktopapp\\gui\\formsinhvien_add.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|D:\\c#\\QuanLySinhVien-v0\\quanlysinhvien_desktopapp\\gui\\formsinhvien_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|solutionrelative:quanlysinhvien_desktopapp\\gui\\formsinhvien_edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|D:\\c#\\QuanLySinhVien-v0\\quanlysinhvien_desktopapp\\dao\\nganhdaotaodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|solutionrelative:quanlysinhvien_desktopapp\\dao\\nganhdaotaodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|D:\\c#\\QuanLySinhVien-v0\\quanlysinhvien_desktopapp\\model\\nganhdaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44DD4827-8FE3-4ADF-B1E4-018B42A24C63}|QuanLySinhVien_DesktopApp\\QuanLySinhVien_DesktopApp.csproj|solutionrelative:quanlysinhvien_desktopapp\\model\\nganhdaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 399,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SinhVien.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\Model\\SinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien_DesktopApp\\Model\\SinhVien.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\Model\\SinhVien.cs",
+              "RelativeToolTip": "QuanLySinhVien_DesktopApp\\Model\\SinhVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:16:59.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormSinhVien_Add.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Add.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Add.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Add.cs",
+              "RelativeToolTip": "QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Add.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:51:31.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormSinhVien_List.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_List.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_List.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_List.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_List.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:20:29.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien_DesktopApp\\GUI\\Program.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\Program.cs",
+              "RelativeToolTip": "QuanLySinhVien_DesktopApp\\GUI\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCIAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T06:58:47.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormSinhVien_Add.Designer.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Add.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Add.Designer.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Add.Designer.cs",
+              "RelativeToolTip": "QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Add.Designer.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAuwMEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:30:47.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SinhVienDAO.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\DAO\\SinhVienDAO.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien_DesktopApp\\DAO\\SinhVienDAO.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\DAO\\SinhVienDAO.cs",
+              "RelativeToolTip": "QuanLySinhVien_DesktopApp\\DAO\\SinhVienDAO.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:04:44.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormSinhVien_Edit.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Edit.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Edit.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Edit.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien_DesktopApp\\GUI\\FormSinhVien_Edit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:59:00.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NganhDaoTao.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\Model\\NganhDaoTao.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien_DesktopApp\\Model\\NganhDaoTao.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\Model\\NganhDaoTao.cs",
+              "RelativeToolTip": "QuanLySinhVien_DesktopApp\\Model\\NganhDaoTao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:15:35.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NganhDaoTaoDAO.cs",
+              "DocumentMoniker": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\DAO\\NganhDaoTaoDAO.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien_DesktopApp\\DAO\\NganhDaoTaoDAO.cs",
+              "ToolTip": "D:\\c#\\QuanLySinhVien-v0\\QuanLySinhVien_DesktopApp\\DAO\\NganhDaoTaoDAO.cs",
+              "RelativeToolTip": "QuanLySinhVien_DesktopApp\\DAO\\NganhDaoTaoDAO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:01:42.2Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
